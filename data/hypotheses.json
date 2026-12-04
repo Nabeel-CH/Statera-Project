@@ -1,0 +1,164 @@
+{
+  "assessments": [
+    {
+      "name": "21 March DNO is monitored",
+      "as_of": "2025-03-21",
+      "project": "ashfield",
+      "failure_mode": "dno_connection_date",
+      "recommendation": "monitor",
+      "float_days": 11,
+      "evidence_since": "2025-03-06",
+      "commercial_date": null,
+      "precedent_projects": [],
+      "forbidden_document_ids": ["ashfield-wk19", "ashfield-board-june", "ashfield-wk27", "ashfield-dno-log"]
+    },
+    {
+      "name": "16 May DNO escalates on float",
+      "as_of": "2025-05-16",
+      "project": "ashfield",
+      "failure_mode": "dno_connection_date",
+      "recommendation": "escalate",
+      "float_days": 4,
+      "evidence_since": "2025-03-06",
+      "commercial_date": null,
+      "forecast": "2025-11-14",
+      "precedent_projects": [],
+      "forbidden_document_ids": ["ashfield-board-june", "ashfield-wk27", "ashfield-dno-log"]
+    },
+    {
+      "name": "7 February transformer slip has a Netherwood precedent and no earlier warning",
+      "as_of": "2025-02-07",
+      "project": "drumgarve",
+      "failure_mode": "transformer_lead_time",
+      "recommendation": "escalate",
+      "precedent_projects": ["netherwood"],
+      "commercial_date": null
+    },
+    {
+      "name": "30 May access review carries the Ashfield crane precedent",
+      "as_of": "2025-05-30",
+      "project": "drumgarve",
+      "failure_mode": "access_constraint",
+      "recommendation": "review",
+      "energisation_impact": "latent",
+      "blocks_start": false,
+      "precedent_projects": ["ashfield"]
+    },
+    {
+      "name": "12 June condition 14 blocks the start and the transformer is not yet binding",
+      "as_of": "2025-06-12",
+      "project": "drumgarve",
+      "failure_mode": "civils_info_late",
+      "recommendation": "review",
+      "blocks_start": true,
+      "energisation_impact": "blocks_start",
+      "precedent_projects": ["netherwood"]
+    },
+    {
+      "name": "12 June transformer is not labelled binding",
+      "as_of": "2025-06-12",
+      "project": "drumgarve",
+      "failure_mode": "transformer_lead_time",
+      "binding": false,
+      "recommendation": "escalate"
+    },
+    {
+      "name": "13 June condition 14 is latent for energisation",
+      "as_of": "2025-06-13",
+      "project": "drumgarve",
+      "failure_mode": "civils_info_late",
+      "recommendation": "review",
+      "blocks_start": true,
+      "energisation_impact": "latent",
+      "precedent_projects": ["netherwood"]
+    },
+    {
+      "name": "13 June transformer is the binding forecast move",
+      "as_of": "2025-06-13",
+      "project": "drumgarve",
+      "failure_mode": "transformer_lead_time",
+      "binding": true,
+      "recommendation": "escalate",
+      "energisation_impact": "moves_forecast"
+    },
+    {
+      "name": "June board calls an open escalation low risk while the forecast still matches",
+      "as_of": "2025-06-25",
+      "project": "ashfield",
+      "failure_mode": "dno_connection_date",
+      "recommendation": "escalate",
+      "forecast": "2025-11-14",
+      "inconsistency": true,
+      "forecast_agrees": true
+    },
+    {
+      "name": "4 July forecast has moved and the escalation is already in the weekly",
+      "as_of": "2025-07-04",
+      "project": "ashfield",
+      "failure_mode": "dno_connection_date",
+      "recommendation": "escalate",
+      "float_days": 0,
+      "forecast": "2025-11-28",
+      "forecast_slip_days": 14,
+      "formal_escalation_date": "2025-07-03"
+    }
+  ],
+  "lead_times": [
+    {
+      "name": "Ashfield DNO detection leads the formal escalation by 48 days",
+      "project": "ashfield",
+      "failure_mode": "dno_connection_date",
+      "first_escalate": "2025-05-16",
+      "reference_event": "2025-07-03",
+      "lead_time_days": 48,
+      "counts_as_early_warning": true
+    },
+    {
+      "name": "Drumgarve transformer has no earlier warning than the slip itself",
+      "project": "drumgarve",
+      "failure_mode": "transformer_lead_time",
+      "first_escalate": "2025-02-07",
+      "reference_event": "2025-02-07",
+      "lead_time_days": 0,
+      "counts_as_early_warning": false
+    }
+  ],
+  "texts": [
+    {
+      "name": "16 May note does not mention the capacity market",
+      "kind": "note",
+      "as_of": "2025-05-16",
+      "project": "ashfield",
+      "failure_mode": "dno_connection_date",
+      "must_contain": ["4 days", "escalate"],
+      "must_not_contain": ["capacity market", "01/12/2025", "2025-12-01", "1 December", "December 2025"]
+    },
+    {
+      "name": "13 June note refuses a further energisation slip",
+      "kind": "note",
+      "as_of": "2025-06-13",
+      "project": "drumgarve",
+      "failure_mode": "civils_info_late",
+      "must_contain": ["does not claim a further energisation slip", "binding"],
+      "must_not_contain": []
+    },
+    {
+      "name": "June inconsistency says the forecast matches and the severity does not",
+      "kind": "inconsistency",
+      "as_of": "2025-06-25",
+      "project": "ashfield",
+      "failure_mode": "dno_connection_date",
+      "must_contain": ["matches the weeklies", "low risk"],
+      "must_not_contain": []
+    },
+    {
+      "name": "Decision record is labelled hypothetical",
+      "kind": "decision",
+      "as_of": "2025-05-16",
+      "project": "ashfield",
+      "failure_mode": "dno_connection_date",
+      "must_contain": ["hypothetical", "16 May 2025", "not what the project team recorded"],
+      "must_not_contain": []
+    }
+  ]
+}

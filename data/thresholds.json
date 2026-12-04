@@ -1,0 +1,4 @@
+{
+  "persistence_days": 42,
+  "float_days_escalate": 5
+}

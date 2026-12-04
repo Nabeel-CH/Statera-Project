@@ -1,0 +1,13 @@
+[project]
+name = "statera-risk"
+version = "0.1.0"
+description = "Repeat-issue register and escalation replay for the Statera take-home."
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
